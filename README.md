@@ -1,4 +1,4 @@
-### Repository of the scripts used in Brueckner, Xu, Tang et al. (bioRxiv 2025.04.15.648906; doi: https://doi.org/10.1101/2025.04.15.648906)
+### Repository of the scripts used in Brückner, L., Xu, R., Tang, J. et al. Micronuclear ecDNA constrains tumor cell fitness and is associated with favorable patient survival. Nat Genet (2026). https://doi.org/10.1038/s41588-026-02782-w
 
 
 #### Single micronucleus sequencing analysis (includes code for preprocessing, analysis and plotting; includes preprocessed raw files and plots)
