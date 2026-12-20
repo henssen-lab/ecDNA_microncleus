@@ -696,7 +696,7 @@ dev.off()
 #######
 ###Ext Fig. 9b (Upset plot)
 #######
-
+##this plot had a typo in the previous version in lines 728 and 767
 
 #make a vectors for different amplicons, to which positve sample will be added
 SMC6 <- c()
@@ -725,7 +725,7 @@ for(x in PN_pass_vec_all_runs){
   if(MDM2_sum > 0){
     MDM2 <- c(MDM2,x)}
   if(CDK4_sum > 0){
-    CDK4 <- c(MDM2,x)}
+    CDK4 <- c(CDK4,x)} ##in the previous version this line was 'CDK4 <- c(CDK4,x)'; thanks to the reader, who identified this typo.
 }
 
 Amplicon_list <- list(MDM2 = MDM2, SMC6 = SMC6, MYCN = MYCN, ODC1 = ODC1, CDK4=CDK4 )
@@ -764,7 +764,7 @@ for(x in MN_pass_vec_all_runs){
   if(MDM2_sum > 0){
     MDM2 <- c(MDM2,x)}
   if(CDK4_sum > 0){
-    CDK4 <- c(MDM2,x)}
+    CDK4 <- c(CDK4,x)} ##in the previous version this line was 'CDK4 <- c(CDK4,x)'; thanks to the reader, who identified this typo.
 }
 
 Amplicon_list1 <- list(MDM2 = MDM2, SMC6 = SMC6, MYCN = MYCN, ODC1 = ODC1, CDK4=CDK4 )
