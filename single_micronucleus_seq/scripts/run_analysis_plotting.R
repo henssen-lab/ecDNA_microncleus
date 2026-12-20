@@ -696,7 +696,7 @@ dev.off()
 #######
 ###Ext Fig. 9b (Upset plot)
 #######
-##this plot had a typo in the previous version in lines 728 and 767
+##this plot had a typo in the previous version in lines 728 and 767; We'd like to thank J.B. for pointing out this typo.
 
 #make a vectors for different amplicons, to which positve sample will be added
 SMC6 <- c()
@@ -725,15 +725,15 @@ for(x in PN_pass_vec_all_runs){
   if(MDM2_sum > 0){
     MDM2 <- c(MDM2,x)}
   if(CDK4_sum > 0){
-    CDK4 <- c(CDK4,x)} ##in the previous version this line was 'CDK4 <- c(CDK4,x)'; thanks to the reader, who identified this typo.
+    CDK4 <- c(CDK4,x)} ##in the previous version this line was 'CDK4 <- c(MDM2,x)'
 }
 
 Amplicon_list <- list(MDM2 = MDM2, SMC6 = SMC6, MYCN = MYCN, ODC1 = ODC1, CDK4=CDK4 )
 
 dir.create("./output/figures/Ext_figure9b")
-pdf("./output/figures/Ext_figure9b/PN_upset.pdf", width = 5, height = 5 )
+pdf("./output/figures/Ext_figure9b/PN_upset.pdf", width = 5, height = 5)
 
-upset(fromList(Amplicon_list), order.by = "freq", mainbar.y.max = 20, empty.intersections = "on", sets.bar.color = "#8B0000", matrix.color = "#8B0000", main.bar.color = "#8B0000", nintersects = 5, keep.order = T, sets = c("MYCN","CDK4","MDM2","ODC1","SMC6"))
+upset(fromList(Amplicon_list), order.by = "freq", mainbar.y.max = 20, empty.intersections = "on", sets.bar.color = "#8B0000", matrix.color = "#8B0000", main.bar.color = "#8B0000", nintersects = 8, keep.order = T, sets = c("MYCN","CDK4","MDM2","ODC1","SMC6"))
 dev.off()
 
 ##MN Upset
@@ -764,13 +764,13 @@ for(x in MN_pass_vec_all_runs){
   if(MDM2_sum > 0){
     MDM2 <- c(MDM2,x)}
   if(CDK4_sum > 0){
-    CDK4 <- c(CDK4,x)} ##in the previous version this line was 'CDK4 <- c(CDK4,x)'; thanks to the reader, who identified this typo.
+    CDK4 <- c(CDK4,x)} ##in the previous version this line was 'CDK4 <- c(MDM2,x)'
 }
 
 Amplicon_list1 <- list(MDM2 = MDM2, SMC6 = SMC6, MYCN = MYCN, ODC1 = ODC1, CDK4=CDK4 )
 pdf("./output/figures/Ext_figure9b/MN_upset.pdf", width = 5, height = 5 )
 
-upset(fromList(Amplicon_list1), order.by = "freq", mainbar.y.max = 20,empty.intersections = "on", nintersects = 5, keep.order = T)
+upset(fromList(Amplicon_list1), order.by = "freq", mainbar.y.max = 20,empty.intersections = "on", nintersects = 8, keep.order = T, sets = c("MYCN","CDK4","MDM2","ODC1","SMC6"))
 dev.off()
 
 
