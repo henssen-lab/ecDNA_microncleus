@@ -18,5 +18,5 @@
 ##### Raw data for this study has been deposited to ArrayExpress under accessions E-MTAB-16933 (RNAseq), E-MTAB-16944 (ChIPseq) and ENA under accessions PRJEB112294 (single micronucleus sequencing) and PRJEB111610 (nanopore).
 
 
-##### (20.12.2026) Note: We'd like to thank J.B. for a discovering a typo in lines 728 and 767 in [run_analysis_plotting.R](https://github.com/henssen-lab/ecDNA_microncleus/blob/main/single_micronucleus_seq/scripts/run_analysis_plotting.R), in which the wrong variable was assigned for CDK4, leading to inaccurate CDK4 counts. This has now been corrected from 'CDK4 <- c(MDM2,x)' to 'CDK4 <- c(CDK4,x)' and the corresponding upset plots have been updated. This change does not change the results, interpretations or conclusions of this article.
+##### (20.12.2026) Note: We'd like to thank J.B. for a discovering a typo in lines 728 and 767 in [run_analysis_plotting.R](https://github.com/henssen-lab/ecDNA_microncleus/blob/main/single_micronucleus_seq/scripts/run_analysis_plotting.R), in which the wrong variable was assigned for CDK4, leading to inaccurate CDK4 counts. This has now been corrected from 'CDK4 <- c(MDM2,x)' to 'CDK4 <- c(CDK4,x)' and the corresponding plots (suppl. figs. 9b,d) have been updated. This change does not change or impair the results, interpretations or conclusions of this article.
 
